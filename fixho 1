@@ -1,0 +1,85 @@
+# FixHo
+
+**FixHo** is a mobile platform connecting Bolivian residents (starting with Santa Cruz de la Sierra) to verified independent technicians for home repairs and maintenance (electricity, plumbing, painting, etc.). Inspired by the sharing economy, it acts as an intermediary and earns a commission per transaction.
+
+## Core Features
+
+1. **User & Technician Registration**
+   - Identity and background verification (ID upload, criminal record check integration).
+   - Profile management for users and technicians.
+
+2. **Standardized Service Catalog**
+   - Preset categories (electricity, plumbing, painting, etc.).
+   - Base prices and add-ons (visible before booking).
+
+3. **Geolocation Matching**
+   - Uses device GPS to match users with nearby technicians.
+   - Map interface for service request and technician tracking.
+
+4. **Body Camera Integration**
+   - Technicians use body cameras (mobile device or external wearable).
+   - Live video streaming to client during service.
+   - Video stored in client’s account cloud storage (with privacy controls).
+
+5. **Escrow Payments**
+   - Clients pay at booking.
+   - Platform holds payment until service completion and approval.
+   - Supports local payment methods: QR codes, bank transfers, mobile wallets.
+
+6. **Ratings & Guarantees**
+   - Post-service ratings and feedback.
+   - Guarantees and rework options for unsatisfactory services.
+
+7. **Admin Dashboard**
+   - Monitor service quality, technician response, complaints, ratings.
+   - Analytics and reporting.
+
+## Priorities
+
+- **Security:** Secure authentication, encrypted data/video, verified profiles.
+- **Traceability:** Audit logs, video records, transaction history.
+- **User Experience:** Intuitive design, easy navigation, responsive UI.
+- **Operational Efficiency:** Automated matching, streamlined payments.
+
+## Tech Stack Suggestions
+
+- **Mobile Frontend:** React Native (Android first, scalable to iOS)
+- **Backend:** Node.js + Express or NestJS
+- **Database:** PostgreSQL (relational), Redis (caching)
+- **Authentication:** Firebase Auth or Auth0
+- **Live Streaming:** Twilio Video SDK or WebRTC
+- **Payments:** Integration with local providers (Red Enlace, Tigo Money, QR payments)
+- **Cloud Storage:** AWS S3 or Google Cloud Storage for video
+- **Admin Dashboard:** React (web), protected route
+
+## Initial Directory Structure
+
+```
+fixho/
+├── app/             # React Native mobile app
+├── backend/         # Node.js API server
+├── admin/           # Admin dashboard (web)
+├── docs/            # Documentation
+└── README.md
+```
+
+## MVP Roadmap
+
+1. **Design wireframes (Figma, etc.)**
+2. **Build registration & verification workflows**
+3. **Develop service catalog and booking flow**
+4. **Implement geolocation and matching**
+5. **Integrate live video (prototype)**
+6. **Setup escrow payment & local payment gateways**
+7. **Launch admin dashboard**
+8. **Test, iterate, launch beta**
+
+## Community & Support
+
+- **Language:** Spanish/Bolivian Spanish
+- **Customer support:** In-app chat, WhatsApp integration
+- **Legal:** Data privacy, video consent, local compliance
+
+## Contribution
+
+See `docs/CONTRIBUTING.md` for details.
